@@ -28,6 +28,13 @@ The model is designed to provide reliable predictions while maintaining high exe
 
 ---
 
+## notes section
+
+- This problem is a classification problem.
+- Model training takes place using the examined method.
+
+---
+
 ## Results
 
 MNISTVision was evaluated on the MNIST test set to measure its classification performance, inference efficiency, and computational cost.
